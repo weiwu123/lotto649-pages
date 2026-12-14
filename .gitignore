@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+.env
+*.local.json
+data/github_publish.json
+data/service.lock
+data/last_run.log
+data/scheduler.json
+.DS_Store
+Thumbs.db
